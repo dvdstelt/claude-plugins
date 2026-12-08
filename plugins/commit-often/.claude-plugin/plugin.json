@@ -1,0 +1,7 @@
+{
+  "name": "commit-often",
+  "description": "Claude commits after each logical change, on a feature branch, without AI attribution, and never pushes.",
+  "author": {
+    "name": "Dennis van der Stelt"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "dvdstelt",
+  "description": "Claude Code plugins by Dennis van der Stelt.",
+  "owner": {
+    "name": "Dennis van der Stelt"
+  },
+  "plugins": [
+    {
+      "name": "commit-often",
+      "source": "./plugins/commit-often",
+      "description": "Claude commits after each logical change, on a feature branch, without AI attribution, and never pushes."
+    }
+  ]
+}
